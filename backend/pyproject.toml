@@ -21,7 +21,7 @@ dependencies = [
     # Decodes photos and runs face detection (YuNet) and recognition (SFace)
     # through its DNN module; the model files are pinned in app/services/face_models.py.
     "opencv-python-headless>=5.0,<6",
-    "sentry-sdk>=2,<3",
+    "sentry-sdk>=2,<4",
 ]
 
 [dependency-groups]
